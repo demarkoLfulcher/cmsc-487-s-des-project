@@ -1,0 +1,71 @@
+CMSC 487 - Meet - in - the - Middle - DeMarko Fulcher
+
+
+The commented code for your implementation of S-DES
+
+-> Check attached file named 's_des.py'
+-> Note that all of the other code files sent will call variables and functions in 
+   's_des.py'
+
+The key used to produce the ciphertext in the known plaintext/ciphertext pairs.
+
+-> ('1011100110', '1101000011'), the 20 bit key pair 
+
+The code you used to implement your Meet in the Middle attack, along with the time
+your attack took to determine the key.
+
+-> Check attached file named 'known_attack.py' for the code that which was used to 
+   execute the known plaintext/ciphertext attack
+-> After running my known plaintext/ciphertext code five times, it average around about 
+   ~.9 seconds 
+
+The code for your brute force key search, along with the time it takes to uncover the
+key
+
+-> Check attached file named 'brute_force.py'
+-> After running my brute force code five times, it average around about ~2.9 minutes 
+
+The decryption of the text encrypted using CBC mode with the key you discovered and
+the code you used to decrypt it
+
+-> Check attached file named 'CBC_mode.py'
+-> 'Congratulations, you have cracked the keys. Do not tell anyone about this. 
+   Your work is impressive.', the decrypted text using the CBC mode
+
+A list of the S-DES weak keys:
+
+-> Check attached file named 'weak_keys.py' for the code that generated the weak keys
+-> Used the notion that a key is weak in DES when all of the subkeys are the same 
+   such that encryption and decryption are the same since the subkeys will be ran in
+   the order. 
+-> Below are the weak keys which were generated:
+	
+	key: 0000000000
+	subkeys: 
+		 -> 00000000
+		 -> 00000000
+		 -> 00000000
+		 -> 00000000
+
+	key: 0001001111
+	subkeys: 
+		 -> 00110110
+		 -> 00110110
+		 -> 00110110
+		 -> 00110110
+
+	key: 1110110000
+	subkeys: 
+		 -> 11001001
+		 -> 11001001
+		 -> 11001001
+		 -> 11001001
+
+	key: 1111111111
+	subkeys: 
+		 -> 11111111
+		 -> 11111111
+		 -> 11111111
+		 -> 11111111
+
+
